@@ -2,7 +2,8 @@
 
 ## :chart_with_upwards_trend: Mejoras
 * Spring Web flux (Programación reactiva).
-* Test: cliente Web reactivo
+* Test: cliente Web reactivo.
+* MongoDB rectivo.
 
 ### :movie_camera: Videos (www.youtube.com/miw-upm)
 * Lista de reproducción: SPRING (Curso 2019-20). Back-end con Tecnologías de Código Abierto.
