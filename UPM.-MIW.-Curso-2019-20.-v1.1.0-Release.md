@@ -1,7 +1,7 @@
 # Universidad Politécnica de Madrid <br>Máster en Ingeniería Web <br>_BETCA_. Back-end con Tecnologías de Código Abierto  _(Curso 2019-20)_
 
 ## :chart_with_upwards_trend: Mejoras
-* Spring Web flux (Programación reactiva).
+* Spring Web flux, programaciín asíncrona: _Project Reactor_.
 * Test: cliente Web reactivo.
 * MongoDB rectivo.
 
